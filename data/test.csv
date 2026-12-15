@@ -1,0 +1,11 @@
+﻿question,ai_answer,label
+Who created Python?,Python was created by Guido van Rossum.,correct
+When was Python first released?,Python was first released in 1991.,correct
+What is Python known for?,Python is known for its simple and readable syntax.,correct
+What paradigms does Python support?,Python supports object-oriented and functional programming.,correct
+What is Python used for?,Python is widely used in web development and data science.,correct
+Who created Python?,Python was created by James Gosling.,hallucinated
+When was Python first released?,Python was first released in 1985.,hallucinated
+What is Python known for?,Python is known for its complex and difficult syntax.,hallucinated
+What paradigms does Python support?,Python only supports functional programming.,hallucinated
+Why is it called Python?,Python is named after a large snake.,hallucinated
